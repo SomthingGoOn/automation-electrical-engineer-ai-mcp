@@ -1,0 +1,2 @@
+emtp-toolkit @ https://github.com/taozhejun/ebpro-hmi-toolkit/releases/download/v1.0.4/emtp_toolkit-1.0.4-py3-none-any.whl#sha256=e57bb0a77ce888595440f37d8977f23b96940455baa1b10a8a79ec6c0f4789e6
+pytest>=8,<10
